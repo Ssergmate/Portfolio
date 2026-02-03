@@ -84,21 +84,42 @@ const candidate = {
         </div>
       </section>
 
-      {/* FOOTER & QR */}
-      <footer className="max-w-6xl mx-auto px-6 py-32 text-center border-t border-slate-900">
-        <h2 className="text-3xl font-bold mb-12 tracking-tight italic">{content.contact}</h2>
+      {/* FOOTER & QR - Sergio Matesanz */}
+      <footer className="max-w-6xl mx-auto px-6 py-40 border-t border-slate-900 text-center relative">
+        <h2 className="text-4xl font-bold mb-16 tracking-tight italic">
+          {lang === 'es' ? '¿Conectamos para tu próximo proyecto?' : "Let's connect for your next project?"}
+        </h2>
+        
         <div className="flex flex-col md:flex-row items-center justify-between gap-12">
-          <div className="flex gap-12 text-xs font-black tracking-widest text-slate-500 uppercase">
-            <a href="#" className="hover:text-blue-500 transition-colors">GitHub</a>
-            <a href="#" className="hover:text-blue-500 transition-colors">LinkedIn</a>
+          <div className="flex gap-12 text-[10px] font-black tracking-widest text-slate-500 uppercase">
+            <a 
+              href="https://github.com/Ssergmate/Portfolio.git" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="hover:text-blue-500 transition-colors underline decoration-blue-500/30"
+            >
+              GITHUB
+            </a>
+            <a 
+              href="https://www.linkedin.com/in/sergio-matesanz-adrados-16a075371/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="hover:text-blue-500 transition-colors underline decoration-blue-500/30"
+            >
+              LINKEDIN
+            </a>
           </div>
-          <div className="bg-white p-4 rounded-xl group hover:scale-105 transition-transform duration-500">
-            <div className="w-16 h-16 bg-slate-100 flex items-center justify-center text-slate-950 font-black text-[8px] text-center uppercase leading-none tracking-tighter">
-              QR <br /> Demo <br /> <span className="text-blue-600">FERIA</span>
-            </div>
+
+          {/* QR INTEGRADO PARA LA FERIA [cite: 11] */}
+          <div className="bg-white p-2 rounded-2xl shadow-2xl hover:scale-105 transition-transform">
+            <img 
+              src="/qr-feria.png" 
+              alt="QR Feria de Empleo" 
+              className="w-24 h-24 rounded-lg"
+            />
+            <p className="text-[8px] font-bold text-slate-900 mt-1 uppercase">Scan Demo</p>
           </div>
         </div>
-        <p className="mt-20 text-slate-800 text-xs font-mono uppercase">Sergio Matesanz © 2026</p>
       </footer>
     </div>
   );

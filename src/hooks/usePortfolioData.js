@@ -3,7 +3,7 @@ import { useState } from 'react';
 export const usePortfolioData = (language) => {
   const translations = {
     es: {
-      profile: "Estudiante de 2º DAM | Desarrollo de Aplicaciones Multiplataforma",
+      profile: "Estudiante de 2º DAM | Nivel B2 de ingles Certificado",
       subtitle: "Apasionado por el desarrollo de software y la optimización de procesos. Como futuro técnico en DAM, me enfoco en soluciones que conectan la lógica de servidor con interfaces intuitivas y de alto rendimiento.",
       projectsTitle: "Portafolio de Aplicaciones",
       deepDiveTitle: "¿Qué aporto como DAM Junior?",
