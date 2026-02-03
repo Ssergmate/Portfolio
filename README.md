@@ -1,16 +1,24 @@
-# React + Vite
+# Frontend Showcase Profesional - Sergio Matesanz
+# Estudiante de 2º DAM | Frontend Junior | React
+Este proyecto es una mini-aplicación web profesional desarrollada como parte de una Situación de Aprendizaje para la Feria de Empleo. El objetivo es demostrar mis competencias técnicas en el ecosistema React y mi capacidad para crear productos con marca profesional.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Tecnologías y Competencias
+Para este proyecto he utilizado un stack moderno enfocado en la eficiencia:
 
-Currently, two official plugins are available:
+React (Functional Components & Hooks): Gestión de estado y lógica modular.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Tailwind CSS: Diseño moderno, responsive y de alto rendimiento.
 
-## React Compiler
+Framer Motion: Animaciones fluidas para mejorar la experiencia de usuario.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I18n (Internationalization): Sistema de cambio de idioma (ES/EN) para demostrar adaptabilidad global.
 
-## Expanding the ESLint configuration
+Inglés B2: Capacidad de comunicación técnica certificada.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Decisiones Técnicas
+
+Arquitectura: Organización basada en components/ y hooks/ para asegurar un código mantenible y escalable.
+
+Performance: Optimización de carga crítica y renderizado para captar la atención del reclutador en tiempo récord.
+
+Estrategia: Diseño enfocado a Startups y empresas de producto que valoran la agilidad y la limpieza del código
